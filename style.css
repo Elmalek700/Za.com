@@ -1,0 +1,92 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* خلفية */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #004aad, #007bff);
+  font-family: 'Montserrat', sans-serif;
+  color: white;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* الكارد */
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 40px;
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+  animation: fadeIn 1.2s ease-in-out;
+  transition: transform 0.4s;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* صورة */
+.profile-img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #fff;
+  animation: float 4s ease-in-out infinite, rotate 8s linear infinite;
+}
+
+/* الاسم */
+h1 {
+  margin: 20px 0 10px;
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  animation: fadeInUp 1.4s ease-in-out;
+}
+
+/* الوصف */
+p {
+  margin: 5px 0;
+  font-size: 1.2rem;
+  opacity: 0.9;
+  animation: fadeInUp 1.6s ease-in-out;
+}
+
+/* تاق */
+.tag {
+  margin-top: 15px;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 10px 20px;
+  border-radius: 12px;
+  display: inline-block;
+  animation: fadeInUp 1.8s ease-in-out;
+}
+
+/* أنيميشن */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes rotate {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
